@@ -1933,14 +1933,15 @@ const porsche: CompanyData = {
   name: "Porsche",
   designTokens: true,
   logo: "https://logo.clearbit.com/porsche.com",
-  figmaKit: "https://designsystem.porsche.com/v3/designing/introduction/",
+  figmaKit: "https://designsystem.porsche.com/v4/designing/introduction/",
   brandGuidelines: undefined,
   voiceAndTone: undefined,
   storybook: undefined,
-  codeDocumentation: "https://designsystem.porsche.com/",
+  codeDocumentation: "https://designsystem.porsche.com/v4/",
   codeRepository:
     "https://github.com/porsche-design-system/porsche-design-system",
   systemName: "Design System",
+  devices: ["Web"],
 };
 
 const razorpay: CompanyData = {
